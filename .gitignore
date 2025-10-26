@@ -1,0 +1,13 @@
+# ========================
+# SQL
+# ========================
+*.sqlproj.user
+*.sqlsettings
+*.dbmdl
+*.bak
+*.mdf
+*.ldf
+*.sql~
+*.tmp
+*.zip
+*.rar
